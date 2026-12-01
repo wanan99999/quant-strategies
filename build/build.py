@@ -314,7 +314,7 @@ document.getElementById("copy").addEventListener("click", async e => {{ const b 
         secs += f"""<section class="cat" id="{k}"><div class="cathead"><h2><span class="dot c-{k}"></span>{n} <small>{len(cards[k])}</small></h2><p>{E(d)}</p></div>
 <div class="cards">{''.join(cards[k]) or '<p class="empty">暂无</p>'}</div></section>"""
     ver = datetime.datetime.now().strftime("%Y%m%d%H%M")
-    body = f"""<header class="hero"><h1>量化策略库</h1>
+    body = f"""<header class="hero"><h1>量化策略库<small class="upd" id="upd"></small></h1>
 <p class="lede">我做过的 A 股策略：每个策略有规则说明、回测报告和可以直接复制到聚宽（JoinQuant）运行的代码。</p>
 <div class="stats"><span><b>{stats['s']}</b> 个策略</span><span><b>{stats['r']}</b> 份报告</span><span><b>{stats['c']}</b> 个代码文件</span><span><b>{stats['d']}</b> 份说明文档</span></div>
 <nav class="catnav">{"".join(f'<a href="#{k}"><span class="dot c-{k}"></span>{n}<small>{len(cards[k])}</small></a>' for k, n, _ in CATS)}<a href="#mine"><span class="dot c-mine"></span>我的组合策略<small id="mineNav">…</small></a><a class="combo-link" href="combo.html">组合配置 →</a></nav></header>

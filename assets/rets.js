@@ -9,6 +9,8 @@
     el.title = x ? `本机按策略规则复算，截至 ${asof}${note ? "（" + note + "）" : ""}` : "这个策略没有固定规则，无法每天复算";
   };
   fetch(URL_ + "?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null).then(d => {
+    const u = document.getElementById("upd");
+    if (u && d && d.asof) { u.textContent = "更新于 " + d.asof; u.title = "收益率按 " + d.asof + " 收盘计算" + (d.ran ? "，" + d.ran + " 算完" : ""); }
     document.querySelectorAll("[data-ret]").forEach(el => {
       const s = el.dataset.ret;
       fill(el, d && d.items && d.items[s], d && d.asof, d && d.note && d.note[s]);

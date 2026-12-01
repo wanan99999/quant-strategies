@@ -144,6 +144,10 @@ h2 { font-family: var(--f-display); font-size: 21px; line-height: 1.4; margin: 0
 .blk .hint { margin: 0; color: var(--ink-3); font-size: 12.5px; line-height: 1.6 }
 .parts-tbl th:nth-child(2) { text-align: left !important } .parts-tbl td.use { font-size: 12.5px; color: var(--ink-2); line-height: 1.5; white-space: nowrap } .parts-tbl td small { color: var(--ink-3); font-size: 12px } .parts-tbl tr.tot td { border-top: 2px solid var(--rule, #ddd) }
 
+/* 标题旁的更新时间（rets.js 填入收益率数据日期） */
+.upd { font-family: var(--f-body); font-size: 13px; font-weight: 400; color: var(--ink-3); margin-left: 14px; letter-spacing: 0; vertical-align: middle; white-space: nowrap }
+.upd:empty { display: none }
+
 /* 代码高亮：浅色 */
 pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
