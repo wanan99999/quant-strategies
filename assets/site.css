@@ -48,6 +48,11 @@ h2 { font-family: var(--f-display); font-size: 21px; line-height: 1.4; margin: 0
 .cm { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-top: 1px dashed var(--rule); padding-top: 8px; margin-top: 2px }
 .cmk { font-size: 12.5px; color: var(--ink-3) } .cmv { font-family: var(--f-body); font-size: 17px; white-space: nowrap }
 .cnt { font-size: 12px; color: var(--ink-3) }
+/* 卡片：近一周 / 近一月 / 近一年收益（本机每晚复算，assets/rets.js 填数） */
+.cr { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 11.5px; color: var(--ink-3); margin-top: -2px }
+.cr b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink-2) }
+.cr b.up { color: var(--act-buy) } .cr b.dn { color: var(--act-sell) }
+.cr .na { font-style: normal }
 .empty { color: var(--ink-3) }
 /* chips */
 .chips { display: flex; gap: 6px; flex-wrap: wrap }
