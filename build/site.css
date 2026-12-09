@@ -147,3 +147,4 @@ h2 { font-family: var(--f-display); font-size: 21px; line-height: 1.4; margin: 0
 /* 标题旁的更新时间（rets.js 填入收益率数据日期） */
 .upd { font-family: var(--f-body); font-size: 13px; font-weight: 400; color: var(--ink-3); margin-left: 14px; letter-spacing: 0; vertical-align: middle; white-space: nowrap }
 .upd:empty { display: none }
+.hub { font-size: 13px; color: var(--ink-2); border: 1px solid var(--rule); border-radius: 999px; padding: 3px 10px; white-space: nowrap; text-decoration: none } .hub:hover { color: var(--ink); border-color: var(--ink-3) }
